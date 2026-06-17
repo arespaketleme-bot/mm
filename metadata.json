@@ -1,0 +1,8 @@
+{
+  "name": "Mersin Yerel Haber Portalı",
+  "description": "Mersin ili için SEO odaklı, hızlı yüklenen, özgün içerikli ve Google AdSense standartlarına tam uyumlu yerel haber portalı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
